@@ -1,0 +1,18 @@
+0.0 --> 8.5
+ Firstly, I am create the CSV file.csv
+
+8.5 --> 15.0
+ then some condition to apply.
+
+15.0 --> 21.0
+ I have selected the above 9 rating
+
+21.0 --> 25.5
+ above 9.0 rating animation.
+
+26.5 --> 29.5
+ df
+
+29.5 --> 31.5
+ bracket and then
+
